@@ -1,0 +1,15 @@
+.clasp.json
+.claspignore
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+*.bak
+*.backup
+*.zip
+.env
+.env.*
+secrets/
+private/
+exports/
+backups/
